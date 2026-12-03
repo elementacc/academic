@@ -537,6 +537,7 @@
     .st-intro { grid-column: 1 / -1; color: var(--textSecondaryColor); max-width: 38ch; }
     .st-tools { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
     .st-pills { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--textPrimaryColor); border-radius: 999px; padding: 2px; }
+    @media (max-width: 1023px) { .st-pills { border: 0; padding: 0; } }
     .st-pill { border-radius: 999px; padding: .2rem .7rem; color: var(--textPrimaryColor); }
     .st-pill:hover { color: var(--textSecondaryColor); }
     .st-pill[aria-pressed="true"] { background: var(--textPrimaryColor); color: var(--bgColor); }
