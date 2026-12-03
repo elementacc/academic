@@ -1,6 +1,6 @@
 """Shared page frame (header, big title, footer) for project, Bio and Reflections pages."""
 
-POSITION = ('<dl><dt>Artist</dt><dd></dd><dt>Lecturer</dt><dd>HTW Berlin</dd>'
+POSITION = ('<dl><dt>Lecturer</dt><dd>HTW Berlin</dd>'
             '<dt>Researcher, HCI</dt><dd>Speculative Realities Lab, Charité and Cluster of Excellence »Matters of Activity. Image Space Material«</dd>'
             '<dt>Ph.D. candidate</dt><dd>TU Berlin</dd></dl>')
 

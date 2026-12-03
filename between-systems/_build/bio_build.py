@@ -11,7 +11,7 @@ def drawing(name):
 
 ROWS = [
   dict(title="Profile", draw="06-motion-figure",
-       a=("Position", [("Artist", ""), ("Lecturer", "HTW Berlin"), ("Researcher, HCI", "Speculative Realities Lab, Charité and Cluster of Excellence »Matters of Activity. Image Space Material«"), ("Ph.D. candidate", "TU Berlin")]),
+       a=("Position", [("Lecturer", "HTW Berlin"), ("Researcher, HCI", "Speculative Realities Lab, Charité and Cluster of Excellence »Matters of Activity. Image Space Material«"), ("Ph.D. candidate", "TU Berlin")]),
        b=("Based in", "Berlin, Germany"),
        text="My starting point is the body: perception, cognition and action form one continuous way of meeting the world, and every interface intervenes in that loop. My doctoral research follows how people learn to draw in immersive space, without a page to lean on, and how they form spatial references through their own movement. With clinicians, designers and data scientists I develop navigational interfaces for complex neurosurgical imaging, where what an interface makes visible changes what can be understood. Alongside research I teach, run practice-based workshops and make creative technology projects. Increasingly I ask how systems that take part in thinking and making, AI among them, change the conditions under which we perceive, reason and come to know."),
   dict(title="Focus", draw=None,
@@ -32,7 +32,7 @@ ROWS = [
        text="I am a lecturer in the Applied Informatics and Industrial Design departments at HTW University of Applied Sciences Berlin. Twice a year I am involved in the seminar “Multidisciplinary Perspectives of Digital Neurosurgery” at Charité with the Speculative Realities Lab."),
   dict(title="Research lab", draw=None,
        a=("Speculative Realities Lab", [("Neurosurgery", ""), ("Anthropology", ""), ("Immersive arts", "")]),
-       b=("Collaboration", "Charité and the Cluster of Excellence »Matters of Activity. Image Space Material«"),
+       b=("Collaboration", "Charité and the <a href=\"https://www.matters-of-activity.de/en/\" target=\"_blank\" rel=\"noopener\">Cluster of Excellence »Matters of Activity. Image Space Material« ↗</a><br><a href=\"https://speculativerealitieslab.pubpub.org/\" target=\"_blank\" rel=\"noopener\">Speculative Realities Lab on PubPub ↗</a><br><a href=\"https://www.matters-of-activity.de/en/posts/12043/the-speculative-realities-lab\" target=\"_blank\" rel=\"noopener\">The Speculative Realities Lab at Matters of Activity ↗</a>"),
        text="I am a researcher at the Speculative Realities Lab, a space connecting neurosurgery, anthropology and the immersive arts, run by Charité with the Cluster of Excellence »Matters of Activity. Image Space Material«."),
   dict(title="Education", draw=None,
        a=("Degrees", [("Ph.D., Human–Computer Interaction", "TU Berlin, expected 2027"), ("MSc, Psychology of Communication", "Sapienza University of Rome, 2015"), ("BA/BFA, Video Direction, Performance and Non-Linear Installation Arts", "IED Milan, 2013")]),
@@ -88,6 +88,7 @@ HTML = f'''<!doctype html>
     a {{ color: inherit; text-decoration: none; }} a:hover {{ color: var(--fg2); }}
     :focus-visible {{ outline: 1px solid var(--fg2); outline-offset: 3px; }}
     .muted {{ color: var(--fg2); }}
+    .spec__b a {{ text-decoration: underline; text-underline-offset: .2em; }}
     .wrap {{ padding: 0 16px; }}
     .g {{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px; }}
     @media (min-width: 900px) {{ .g {{ grid-template-columns: repeat(12, minmax(0, 1fr)); }} }}
