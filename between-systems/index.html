@@ -414,6 +414,7 @@
     .cases { margin-top: 2.1875rem; padding-top: .75rem; border-top: 1px solid var(--borderColor); }
     .cases__headline { grid-column-end: span var(--grid-cols); }
     .cases__title { margin-top: 1.25rem; }
+    @media (min-width: 1024px) { .cases__title { white-space: nowrap; } }
     .cases__sub { grid-column-end: span 3; }
     .cases__text, .cases__filters, .projects { grid-column-end: span var(--grid-cols); }
     .cases__text { margin-top: 1rem; }
@@ -425,7 +426,7 @@
     .proj.is-hidden { display: none; }
     @media (min-width: 1024px) {
       .cases { margin-top: 4.5rem; }
-      .cases__headline { grid-column: 1 / span 9; grid-row: 1; margin-bottom: 2.5rem; }
+      .cases__headline { grid-column: 1 / span 11; grid-row: 1; margin-bottom: 2.5rem; }
       .cases__sub { grid-column: 3 / span 2; grid-row: 1; }
       .cases__text { grid-column: 7 / span 3; grid-row: 1; margin-top: 0; margin-bottom: 2.5rem; }
       .cases__filters { grid-column: 10 / span 3; grid-row: 1; margin: 0; align-content: flex-start; }
@@ -532,6 +533,7 @@
       grid-column: 1 / -1;
       font-size: clamp(2.75rem, 7.2vw, 7.5rem); line-height: .92; letter-spacing: -.035em;
     }
+    .st-title .n { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .26em; letter-spacing: .3em; vertical-align: 2.3em; margin-right: .3em; font-weight: 400; }
     .st-intro { grid-column: 1 / -1; color: var(--textSecondaryColor); max-width: 38ch; }
     .st-tools { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
     .st-pills { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--textPrimaryColor); border-radius: 999px; padding: 2px; }
@@ -777,7 +779,7 @@
 
     <!-- ============ (01) Research (cases) ============ -->
     <section id="research" class="cases subgrid">
-      <div class="cases__headline"><p class="t-label">Selected work</p><h2 class="st-title cases__title">Research &amp; Practice</h2></div>
+      <div class="cases__headline"><p class="t-label">Selected work</p><h2 class="st-title cases__title"><span class="n" aria-hidden="true">(1)</span>Research &amp; <span class="n" aria-hidden="true">(3)</span>Practice</h2></div>
       <div class="cases__filters t-body" role="group" aria-label="Filter projects">
         <button class="button--reset" data-filter="all" aria-pressed="true">All</button><span>,&nbsp;</span>
         <button class="button--reset" data-filter="spatial" aria-pressed="false">Spatial interaction</button><span>,&nbsp;</span>
@@ -874,7 +876,7 @@
     <!-- ============ Student projects (archive) ============ -->
     <section id="students" class="students subgrid t-body" aria-labelledby="students-h">
       <div class="st-head">
-        <h2 id="students-h" class="st-title">Teaching</h2>
+        <h2 id="students-h" class="st-title"><span class="n" aria-hidden="true">(2)</span>Teaching</h2>
         <p class="st-intro">Student projects from courses, seminars and theses: exhibitions, prototypes and workshops.</p>
         <div class="st-tools">
           <div class="st-pills" role="group" aria-label="Filter by course" id="st-filters"></div>
