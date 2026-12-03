@@ -74,6 +74,7 @@ PROJECTS = [
          diagram=True,
          feature=True,
          docs="movement",
+         archive_link=True,
          media=dict(
              dir="media/movement",
              figure=("input-icons.jpg", "Input modalities: foot, eye, full body, head, hand"),
@@ -237,6 +238,16 @@ def publication_html():
         '</div></div></section>')
 
 
+def archive_link_html():
+    return ('<section class="feature pub" aria-labelledby="arch-h">'
+        '<p class="feature__kicker">Archive</p>'
+        '<h2 id="arch-h" class="feature__title pub__title">Body-Sketch:<br>Movement-based Sketching Immersive Interface</h2>'
+        '<div class="feature__body pub__body"><figure class="feature__img pub__img"><a href="https://elementa.cc/projects/mbi.html" target="_blank" rel="noopener"><img src="media/movement/archive-cover.jpg" alt="Line drawing from the Body-Sketch project" loading="lazy"></a></figure><div class="feature__text pub__text">'
+        '<p>The earlier project archive of Body-Sketch on Elementa: concept, interface studies, dynamic brushes that change width and colour with movement velocity, and notes from the development since 2023.</p>'
+        '<p class="pub__doi"><a href="https://elementa.cc/projects/mbi.html" target="_blank" rel="noopener">Open the archive ↗</a></p>'
+        '</div></div></section>')
+
+
 def axis_html():
     arrow = ('<svg class="axis__arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26a16 16 0 0 1 30-8" fill="none" stroke="currentColor" stroke-width="2"/>'
              '<path d="M39 9v10h-10" fill="none" stroke="currentColor" stroke-width="2"/>'
@@ -299,6 +310,7 @@ def page(i, p):
     FR_TITLE = frame.title("../", 3 if p.get("practice") else 1, "Practice" if p.get("practice") else "Research", "index.html#research", esc(p["title"]))
     FR_FOOTER = frame.footer()
     vr_html = (axis_html() if p.get("axis") else "")
+    docs_tail = archive_link_html() if p.get("archive_link") else ""
     docs = (publication_html() if p.get("publication") else "") + (feature_html() if p.get("feature") else "") + (docs_html(p["docs"]) if p.get("docs") else "")
     diagram_html = (f'<section class="diagram" aria-label="Diagram"><h2 class="bar">fig. 01 — Body as input</h2>'
                     f'<div class="diagram__frame">{diagram()}</div></section>') if p.get("diagram") else ""
@@ -406,6 +418,7 @@ def page(i, p):
   {vr_html}
   {docs}
   {diagram_html}
+  {docs_tail}
 
   {FR_FOOTER}
 
