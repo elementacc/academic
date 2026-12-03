@@ -116,8 +116,8 @@ Also: Interaction Design, Industrial Design, HTW Berlin.
 
 | Project | Year | Context | Description |
 |---|---|---|---|
-| ÜNIO | 2026 | Thesis, Industrial Design | A head-worn mouse for people with quadriplegia, designed “für mehr Barrierefreiheit” (for more accessibility). |
-| SHIFT | 2026 | Thesis, Industrial Design | Programmable matter as a sustainable and reusable design approach: one neutral block reconfigures into adjustable seating. |
+| ÜNIO | 2026 | Thesis | A head-worn mouse for people with quadriplegia, designed “für mehr Barrierefreiheit” (for more accessibility). |
+| SHIFT | 2026 | Thesis | Programmable matter as a sustainable and reusable design approach: one neutral block reconfigures into adjustable seating. |
 | Turn It Up | 2025 | Natural User Interfaces | A Bluetooth speaker with deformable input through touch on a soft knitted body. |
 | formFONIE | 2025 | Natural User Interfaces | Tufted textile panels wired with electronics, turning a soft surface into an interface. |
 | FlipSync | 2025 | Natural User Interfaces | A sensor glove that measures turned pages and reading rate. |
