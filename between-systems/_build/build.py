@@ -240,13 +240,14 @@ def publication_html():
 
 def archive_link_html():
     u = "https://movement-based-interfaces.xyz/archive"
-    return ('<section class="feature pub" aria-labelledby="arch-h">'
-        '<p class="feature__kicker">Archive</p>'
-        '<h2 id="arch-h" class="feature__title pub__title">Movement and Embodied<br>Interfaces Archive</h2>'
-        f'<div class="feature__body pub__body"><figure class="feature__img pub__img"><a href="{u}" target="_blank" rel="noopener"><img src="media/movement/mbi-archive.jpg" alt="Archive page of the Movement and Embodied Interfaces Archive" loading="lazy"></a></figure><div class="feature__text pub__text">'
-        '<p>A curatorial platform and research space, collecting interviews, software toolkits, live documentation and experimental systems.</p>'
-        f'<p class="pub__doi"><a href="{u}" target="_blank" rel="noopener">movement-based-interfaces.xyz ↗</a></p>'
-        '</div></div></section>')
+    return ('<section class="arch-hl" aria-labelledby="arch-h">'
+        f'<a class="arch-hl__img" href="{u}" target="_blank" rel="noopener"><img src="media/movement/mbi-archive.jpg" alt="Archive page of the Movement and Embodied Interfaces Archive" loading="lazy"></a>'
+        '<div class="arch-hl__text">'
+        '<p class="arch-hl__kicker">Archive</p>'
+        '<h2 id="arch-h" class="arch-hl__title">Movement and Embodied Interfaces Archive</h2>'
+        '<p class="arch-hl__desc">A curatorial platform and research space, collecting interviews, software toolkits, live documentation and experimental systems.</p>'
+        f'<p class="arch-hl__link"><a href="{u}" target="_blank" rel="noopener">movement-based-interfaces.xyz ↗</a></p>'
+        '</div></section>')
 
 
 def axis_html():

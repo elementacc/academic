@@ -307,6 +307,23 @@
     .axis__stage:hover .axis__arrow { transform: scale(1.35); color: #ff3b1f; }
     @media (min-width: 900px) { .axis__stage { height: min(78vh, 760px); } }
 
+    /* ---------- Archive highlight (movement page) ---------- */
+    .arch-hl { margin: calc(var(--gap) * 6) var(--gap) 0; padding: var(--gap); background: var(--layer1Color); display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .arch-hl__img { display: block; overflow: hidden; }
+    .arch-hl__img img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
+    .arch-hl__img:hover img { transform: scale(1.02); }
+    .arch-hl__text { display: flex; flex-direction: column; gap: 14px; padding: 4px 4px 8px; }
+    .arch-hl__kicker { margin: 0; color: var(--textSecondaryColor); }
+    .arch-hl__title { margin: 0; font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.6rem); line-height: 1.02; letter-spacing: -.03em; max-width: 14ch; }
+    .arch-hl__desc { margin: 0; max-width: 34ch; }
+    .arch-hl__link { margin: 0; }
+    .arch-hl__link a { text-decoration: underline; text-underline-offset: .2em; }
+    @media (min-width: 900px) {
+      .arch-hl { grid-template-columns: 7fr 5fr; gap: 28px; align-items: stretch; }
+      .arch-hl__text { justify-content: space-between; padding: 6px 8px 8px 0; }
+      .arch-hl__title { margin-bottom: auto; }
+    }
+
     .sh, .sw, .sf { --fr-ink: #202020; --fr-2: #767676; --fr-3: #b3b3b3; --fr-line: #ededed; --fr-gap: 8px;
       font-family: "UN_11ST_Regular", "Helvetica Neue", Arial, sans-serif; color: var(--fr-ink); }
     .sh { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--fr-gap); padding: 13px var(--fr-gap) 12px; border-bottom: 1px solid var(--fr-line); font-size: 14px; line-height: 1.15; row-gap: 14px; }
