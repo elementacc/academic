@@ -93,7 +93,7 @@ PROJECTS = [
          ],
          info_blocks=[
              ("References", "Trisha Brown, “It’s a Draw/Live Feed” (2003)"),
-             ("Credits", "Designed and developed by students of HTW University of Applied Sciences Berlin, IKG (Informatik in Kultur und Gesundheit), 2023–2026. Concept and supervision by the author of this archive."),
+             ("Credits", "Designed and developed by students of HTW University of Applied Sciences Berlin, IKG (Informatik in Kultur und Gesundheit), 2023–2026. Concept and supervision: Paulina Greta Stefanovic."),
          ]),
     dict(slug="04-subcortical-matters", no="04", title="Subcortical Matters", practice=True,
          area="Scientific Visualization, Immersive Analytics", type="Collaborative work, Charité",
@@ -444,3 +444,7 @@ for i, p in enumerate(PROJECTS):
     path = os.path.join(OUT, "projects", p["slug"] + ".html")
     open(path, "w").write(page(i, p))
     print("wrote", path)
+
+sys.path.insert(0, HERE)
+import seo
+seo.patch(OUT)

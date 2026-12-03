@@ -210,3 +210,8 @@ HTML = f'''<!doctype html>
 '''
 open(os.path.join(OUT, "bio.html"), "w").write(HTML)
 print("wrote bio.html")
+
+import sys as _s, os as _o
+_s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+import seo
+seo.patch(OUT)
