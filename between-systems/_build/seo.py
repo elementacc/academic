@@ -10,7 +10,7 @@ import json, os, re, sys, html, datetime
 BASE = "https://paulina.elementa.cc"
 NAME = "Paulina Greta Stefanovic"
 EMAIL = "paulina@elementa.cc"
-IMAGE = BASE + "/media/vr/axis-render.jpg"
+IMAGE = BASE + "/media/share.jpg"  # 1200x630, rendered from the homepage sketching animation
 TODAY = datetime.date.today().isoformat()
 
 PERSON = {
@@ -115,6 +115,9 @@ def head_block(path, title, desc, kind):
     e = html.escape
     url = url_of(path)
     return (f'<title>{e(title)}</title>\n'
+            f'  <link rel="icon" href="/favicon.ico" sizes="any" />\n'
+            f'  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />\n'
+            f'  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />\n'
             f'  <meta name="description" content="{e(desc)}" />\n'
             f'  <meta name="author" content="{NAME}" />\n'
             f'  <meta name="robots" content="index, follow, max-image-preview:large" />\n'
@@ -125,6 +128,9 @@ def head_block(path, title, desc, kind):
             f'  <meta property="og:description" content="{e(desc)}" />\n'
             f'  <meta property="og:url" content="{url}" />\n'
             f'  <meta property="og:image" content="{IMAGE}" />\n'
+            f'  <meta property="og:image:width" content="1200" />\n'
+            f'  <meta property="og:image:height" content="630" />\n'
+            f'  <meta property="og:image:alt" content="Lines drawn in space: 3D sketch strokes in motion" />\n'
             f'  <meta property="og:locale" content="en_GB" />\n'
             + (f'  <meta property="profile:first_name" content="Paulina Greta" />\n'
                f'  <meta property="profile:last_name" content="Stefanovic" />\n' if kind == "profile" else "")
@@ -137,7 +143,7 @@ def head_block(path, title, desc, kind):
 
 
 STRIP = [r'\s*<title>.*?</title>', r'\s*<meta name="(description|author|robots|twitter:[^"]+)"[^>]*>',
-         r'\s*<meta property="(og|profile):[^"]+"[^>]*>', r'\s*<link rel="(canonical|alternate)"[^>]*>',
+         r'\s*<meta property="(og|profile):[^"]+"[^>]*>', r'\s*<link rel="(canonical|alternate|icon|apple-touch-icon)"[^>]*>',
          r'\s*<script type="application/ld\+json"[^>]*>.*?</script>']
 
 
