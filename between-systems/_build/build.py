@@ -239,12 +239,13 @@ def publication_html():
 
 
 def archive_link_html():
+    u = "https://movement-based-interfaces.xyz/archive"
     return ('<section class="feature pub" aria-labelledby="arch-h">'
         '<p class="feature__kicker">Archive</p>'
-        '<h2 id="arch-h" class="feature__title pub__title">Body-Sketch:<br>Movement-based Sketching Immersive Interface</h2>'
-        '<div class="feature__body pub__body"><figure class="feature__img pub__img"><a href="https://elementa.cc/projects/mbi.html" target="_blank" rel="noopener"><img src="media/movement/archive-cover.jpg" alt="Line drawing from the Body-Sketch project" loading="lazy"></a></figure><div class="feature__text pub__text">'
-        '<p>The earlier project archive of Body-Sketch on Elementa: concept, interface studies, dynamic brushes that change width and colour with movement velocity, and notes from the development since 2023.</p>'
-        '<p class="pub__doi"><a href="https://elementa.cc/projects/mbi.html" target="_blank" rel="noopener">Open the archive ↗</a></p>'
+        '<h2 id="arch-h" class="feature__title pub__title">Movement and Embodied<br>Interfaces Archive</h2>'
+        f'<div class="feature__body pub__body"><figure class="feature__img pub__img"><a href="{u}" target="_blank" rel="noopener"><img src="media/movement/mbi-archive.jpg" alt="Archive page of the Movement and Embodied Interfaces Archive" loading="lazy"></a></figure><div class="feature__text pub__text">'
+        '<p>A curatorial platform and research space, collecting interviews, software toolkits, live documentation and experimental systems.</p>'
+        f'<p class="pub__doi"><a href="{u}" target="_blank" rel="noopener">movement-based-interfaces.xyz ↗</a></p>'
         '</div></div></section>')
 
 
