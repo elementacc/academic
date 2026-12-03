@@ -116,6 +116,7 @@ def head_block(path, title, desc, kind):
     url = url_of(path)
     return (f'<title>{e(title)}</title>\n'
             f'  <link rel="icon" href="/favicon.ico" sizes="any" />\n'
+            f'  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />\n'
             f'  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />\n'
             f'  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />\n'
             f'  <meta name="description" content="{e(desc)}" />\n'
