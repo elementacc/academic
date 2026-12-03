@@ -10,7 +10,7 @@ import json, os, re, sys, html, datetime
 BASE = "https://paulina.elementa.cc"
 NAME = "Paulina Greta Stefanovic"
 EMAIL = "paulina@elementa.cc"
-IMAGE = BASE + "/media/share.jpg"  # 1200x630, rendered from the homepage sketching animation
+IMAGE = BASE + "/media/share.jpg"  # 1200x630, geometric figure
 TODAY = datetime.date.today().isoformat()
 
 PERSON = {
@@ -131,7 +131,7 @@ def head_block(path, title, desc, kind):
             f'  <meta property="og:image" content="{IMAGE}" />\n'
             f'  <meta property="og:image:width" content="1200" />\n'
             f'  <meta property="og:image:height" content="630" />\n'
-            f'  <meta property="og:image:alt" content="Lines drawn in space: 3D sketch strokes in motion" />\n'
+            f'  <meta property="og:image:alt" content="A geometric human figure" />\n'
             f'  <meta property="og:locale" content="en_GB" />\n'
             + (f'  <meta property="profile:first_name" content="Paulina Greta" />\n'
                f'  <meta property="profile:last_name" content="Stefanovic" />\n' if kind == "profile" else "")
